@@ -1,0 +1,1 @@
+# Thesis-Financial-AI-model
