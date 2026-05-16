@@ -1,0 +1,17 @@
+{
+  "total_examples": 500,
+  "training_examples": 450,
+  "validation_examples": 50,
+  "format": "messages JSONL",
+  "base_columns_used": [
+    "Profile",
+    "Age",
+    "Financial_Literacy",
+    "Risk_Tolerance",
+    "Financial_Objective",
+    "Income_Stability",
+    "Time_Horizon",
+    "Question",
+    "Configured_Output"
+  ]
+}

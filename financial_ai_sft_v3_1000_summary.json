@@ -1,0 +1,12 @@
+{
+  "base_examples_preserved": 513,
+  "added_examples_total": 487,
+  "added_incomplete_profile_examples": 300,
+  "added_out_of_scope_examples": 180,
+  "added_mixed_incomplete_out_of_scope_examples": 7,
+  "new_train_examples": 900,
+  "new_valid_examples": 100,
+  "new_full_examples": 1000,
+  "system_prompt_embedded": true,
+  "design_goal": "Stronger gatekeeping for incomplete profiles and refusal for out-of-scope non-financial questions."
+}

@@ -1,0 +1,12 @@
+{
+  "original_train_examples": 450,
+  "original_valid_examples": 50,
+  "original_full_examples": 500,
+  "added_examples_total": 13,
+  "added_incomplete_profile_examples": 9,
+  "added_out_of_scope_examples": 5,
+  "new_train_examples": 461,
+  "new_valid_examples": 52,
+  "new_full_examples": 513,
+  "target_range_ok": true
+}
